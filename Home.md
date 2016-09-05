@@ -1,4 +1,4 @@
-Welcome to the ktan wiki!
+# ktan
 
 This is our recording system for tetrode recordings.
 
