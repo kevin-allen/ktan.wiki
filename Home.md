@@ -3,7 +3,7 @@
 This is our recording system for tetrode recordings.
 
 ## Material
-You will need slightly different options depending on what microdrive configuration you are using. For a microdrive with 32 channels, here is what we use. I put 3 recording cables and 2 amplifiers so that there is a backups if something goes wrong.
+You will need slightly different options depending on what microdrive configuration you are using. For a microdrive with 32 channels, here is what we use. I put 3 recording cables and 2 amplifiers so that there are backups if something goes wrong.
 
   - Computer with a usb port. The computer should run a recent version of Linux operating system (Ubuntu and Fedora have been used in the past). A good graphic card will not hurt.
   - 1 x RHD2000 USB interface board Intan (C3100, includes USB cable and power source) $ 2,755 x 1
