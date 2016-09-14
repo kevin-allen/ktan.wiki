@@ -1,4 +1,4 @@
-Here is a list of different tests that were done with ktan. It is used as a working document to keep track of what has or has not been done.
+Here is a list of different tests that were run with ktan. It is used as a working document to keep track of what has or has not been done. They can also be run on a new installation to make sure it is stable.
 
 # Long duration ktan recording
 
