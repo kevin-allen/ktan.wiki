@@ -12,6 +12,6 @@ Terminal 2
 
     for i in `seq 1 72`; do echo $i ; ktanStartStop start_rec; sleep 19m ; ktanStartStop stop_rec; sleep 1m ;done
 
-  * With 32 channel amplifier:
-  * With 64 channel amplifier:
+  * With 32 channel amplifier: passed.
+  * With 64 channel amplifier: 
   * With 2 x 16 channel amplifiers:
