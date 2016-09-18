@@ -16,4 +16,4 @@ Terminal 2
 
   * With 32 channel amplifier: done
   * With 64 channel amplifier: done
-  * With 2 x 16 channel amplifiers: 
+  * With 2 x 16 channel amplifiers: done
