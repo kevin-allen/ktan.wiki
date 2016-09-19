@@ -17,3 +17,17 @@ Terminal 2
   * With 32 channel amplifier: done
   * With 64 channel amplifier: done
   * With 2 x 16 channel amplifiers: done
+
+# ktan and positrack together
+
+Terminal 1
+
+    ktan
+
+Terminal 2
+
+    positrack
+
+Terminal 3
+
+    for i in `seq 1 24`; do echo $i ; ktanStartStop start_rec; sleep 2s; positrackStartStop start_tracking; sleep 19m ; positrackStartStop stop_tracking; sleep 2s; ktanStartStop stop_rec; sleep 1m ;done
