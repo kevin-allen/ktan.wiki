@@ -31,3 +31,6 @@ Terminal 2
 Terminal 3
 
     for i in `seq 1 24`; do echo $i ; ktanStartStop start_rec; sleep 2s; positrackStartStop start_tracking; sleep 19m ; positrackStartStop stop_tracking; sleep 2s; ktanStartStop stop_rec; sleep 1m ;done
+
+* With 2 x 16 channel amplifiers: done
+
