@@ -1,4 +1,4 @@
-# The installation notes are for a computer running recent Fedora or Ubuntu software.
+The installation notes are for a computer running recent Fedora or Ubuntu software.
 
 Get the source code from the github directory
 
