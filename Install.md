@@ -16,3 +16,5 @@ Go into the source directory and build ktan:
     ./configure 
     make
     sudo make install
+
+Then you should be able to run ktan by opening a terminal and running the `ktan` command.
