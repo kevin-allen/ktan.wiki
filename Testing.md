@@ -34,9 +34,10 @@ Terminal 3
 
 * With 2 x 16 channel amplifiers: done, number of ttl pulses from positrack in .dat files matches the length of the positrack file.
 
-# Test 3: ktan with positrack control from a remote desktop
+# Test 3: ktan with positrack control with a remote desktop
 
-The recording computer running Ubuntu was set up to allow desktop sharing. After booting the recording computer, the user needs to log in with the gui (type password and press enter). Only then is remote desktop available.
+On the recording computer running Ubuntu, install the thinlinc server. On a second computer, install a thinlinc client. 
+Restart the recording computer. From the client computer, start the thinlinc client to get remote access to the recording computer.
 
 Then from a second computer I ran Test 2.
 
