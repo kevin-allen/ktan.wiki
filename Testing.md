@@ -36,7 +36,9 @@ Terminal 3
 
 # Test 3: ktan with positrack control from a remote desktop
 
-The recording computer running Ubuntu was set up to allow desktop sharing. Then from a second computer I ran Test 2.
+The recording computer running Ubuntu was set up to allow desktop sharing. After booting the recording computer, the user needs to log in with the gui (type password and press enter). Only then is remote desktop available.
+
+Then from a second computer I ran Test 2.
 
 * With 2 x 16 channel amplifiers: done.
 
