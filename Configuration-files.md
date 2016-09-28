@@ -5,3 +5,6 @@ Put one channel per line and this will be your default recording channels
 
 # ktan.file.base
 You can but the default file base for the file being recorded. This is usually the name of the subject.
+
+# ktan.oscilloscope.group.channels
+You can but the default channels to display on each group of the oscilloscope. The file should have two columns: group channel. For example to add channel 1 to group 2, you add the line `2 1` to the file.
