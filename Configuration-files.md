@@ -8,3 +8,6 @@ You can but the default file base for the file being recorded. This is usually t
 
 # ktan.oscilloscope.group.channels
 You can but the default channels to display on each group of the oscilloscope. The file should have two columns: group channel. For example to add channel 1 to group 2, you add the line `2 1` to the file.
+
+# ktan.max.recording.time
+This is a file containing the maximum recording time of a single .dat file. The time is in minutes.
