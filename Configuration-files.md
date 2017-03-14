@@ -11,3 +11,6 @@ You can but the default channels to display on each group of the oscilloscope. T
 
 # ktan.max.recording.time
 This is a file containing the maximum recording time of a single .dat file. The time is in minutes.
+
+# change configuration files between subjects
+There is a program to quickly change the configuration files used by ktan. The trick is to create a series of file for each animal. For example ktan.recording.channels.ka199, ktan.file.base.ka199, etc. Then you run `ktanCopyUserConfig.sh ka199`. This will copy ktan.recording.channels.ka199 to ktan.recording.channels. If you restart ktan, you will have the new default values.
