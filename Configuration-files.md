@@ -13,7 +13,7 @@ You can but the default channels to display on each group of the oscilloscope. T
 This is a file containing the maximum recording time of a single .dat file. The time is in minutes.
 
 # ktan.dac.output
-You can set up to 8 channels that will be fed into the digital-to-analog (DAC) output of the Intan Evaluation Board. If the file is not present, the DAC outputs are disabled.
+You can set up to 8 channels that will be fed into the digital-to-analog (DAC) output of the Intan Evaluation Board. List the channels you want, one channel per line. If the file is not present, the DAC outputs are disabled.
 
 
 # change configuration files between subjects
