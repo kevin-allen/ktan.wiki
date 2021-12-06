@@ -23,6 +23,7 @@ You can select which channels are saved using the `ktan.recording.channels` file
 
 
 
+
 ## `vhdr` files
 
 This header file is a text file. The `vhdr` file gives you information about the program used for recording, the sampling rate, the channels recorded, etc.
