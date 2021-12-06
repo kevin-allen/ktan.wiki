@@ -21,7 +21,7 @@ This organization dictates how the raw data files will be read by other programs
 
 You can select which channels are saved using the `ktan.recording.channels` file. The order of channels is always the same. They are saved in ascending order, from 0 to 128, irrespective of the order you might put in the `ktan.recording.channels` file. If a channel is not in `ktan.recording.channels`, it will not be in the .dat file.
 
-
+The display (oscilloscope) of ktan is not affecting the channels that are saved by ktan. You can add or remove channels from the oscilloscope and it will have no effect. The content of the `ktan.oscilloscope.group.channels` has no effect on which channels are saved.
 
 
 ## `vhdr` files
