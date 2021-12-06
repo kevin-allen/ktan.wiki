@@ -1,6 +1,7 @@
 # ktan output files
 
 ## `dat` files
+
 The electrophysiological signals are saved in a `dat` file. This is a binary file with 16 bits per data point. Each data point is represented as a short integer. This limits the range of values from -32768 to 32767. Normally, the files contain data from several recording channels (from 1 to 128) for a series of samples at equal time intervals (generally 20 kHz). In the file, the data from each sample are stored together. For example, if one is recording 4 channels for a during of 3 samples, the binary file would look like this:
 
 sample0_channel0
@@ -17,6 +18,9 @@ sample2_channel2
 sample2_channel3
 
 This organization dictates how the raw data files will be read by other programs.
+
+You can select which channels are saved using the xxx file. The order of channels is always the same. They are saved in ascending order, from 0 to 128, irrespective of the order you might put in the xxx file. 
+
 
 
 ## `vhdr` files
