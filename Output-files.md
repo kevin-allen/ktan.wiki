@@ -19,7 +19,7 @@ sample2_channel3
 
 This organization dictates how the raw data files will be read by other programs.
 
-You can select which channels are saved using the xxx file. The order of channels is always the same. They are saved in ascending order, from 0 to 128, irrespective of the order you might put in the xxx file. 
+You can select which channels are saved using the `ktan.recording.channels` file. The order of channels is always the same. They are saved in ascending order, from 0 to 128, irrespective of the order you might put in the `ktan.recording.channels` file. 
 
 
 
